@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Cómo apropiarse de la filosofía para vivir? · Philopharmakon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f7f3ec;--surface:#fffdf8;--ink:#2a2622;--muted:#6b645b;--accent:#8a4b2a;--line:#e2d9ca;
+--serif:"EB Garamond",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1c1a17;--surface:#25221e;--ink:#efe8dc;--muted:#a79f92;--accent:#d9a074;--line:#38342e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1a17;--surface:#25221e;--ink:#efe8dc;--muted:#a79f92;--accent:#d9a074;--line:#38342e;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:1.15rem;line-height:1.65}
+.wrap{max-width:900px;margin:0 auto;padding:0 1.25rem}
+header.hero{padding:4rem 0 2.5rem;text-align:center;border-bottom:1px solid var(--line)}
+.kicker{font-family:var(--sans);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 1rem}
+h1{font-weight:500;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:0 0 1.2rem}
+.lead{font-size:1.3rem;color:var(--muted);max-width:660px;margin:0 auto 1.6rem;font-style:italic}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1.4rem}
+nav a{font-family:var(--sans);font-size:.82rem;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;text-decoration:none}
+.btn{display:inline-block;font-family:var(--sans);font-size:.95rem;font-weight:500;background:var(--accent);color:var(--bg);padding:.8rem 1.6rem;border-radius:999px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+section{padding:3.2rem 0;border-bottom:1px solid var(--line)}
+h2{font-weight:500;font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 1rem;line-height:1.2}
+h3{font-weight:500;font-size:1.35rem;margin:0 0 .4rem;line-height:1.25}
+p{margin:0 0 1rem}.muted{color:var(--muted)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:1.4rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.3rem}
+.card p{font-size:1rem;margin:0}.card p+p{margin-top:.6rem}
+.tag{font-family:var(--sans);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem;display:block}
+.course{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.6rem;margin-top:1.2rem}
+.course ul{margin:.7rem 0 1rem;padding-left:1.2rem;font-size:1.03rem}.course li{margin-bottom:.25rem}
+.meta{font-family:var(--sans);font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem}
+.three{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:1.4rem}
+.three div{border-left:2px solid var(--accent);padding-left:1rem}.three p{font-size:1rem;margin:0}
+blockquote{margin:1.4rem 0;padding-left:1.1rem;border-left:3px solid var(--accent);font-style:italic;font-size:1.2rem}
+.authors{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1.4rem}
+.authors h3{font-size:1.1rem;color:var(--accent)}.authors p{font-size:.98rem;margin:0;color:var(--muted)}
+.read{counter-reset:r;list-style:none;padding:0;margin:1.2rem 0 0}
+.read li{counter-increment:r;position:relative;padding:0 0 1rem 2.6rem;font-size:1.05rem}
+.read li::before{content:counter(r);position:absolute;left:0;top:.05rem;width:1.8rem;height:1.8rem;border:1px solid var(--accent);border-radius:50%;text-align:center;font-family:var(--sans);font-size:.8rem;line-height:1.7rem;color:var(--accent)}
+.read b{font-weight:500}
+#contacto{text-align:center;border-bottom:0}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+footer{padding:2.5rem 0 4rem;text-align:center;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+.period{font-family:var(--sans);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:2.4rem 0 0}
+.period:first-of-type{margin-top:1rem}
+.course .ask{font-style:italic;color:var(--muted);margin-bottom:.6rem}
+.course .text{font-family:var(--sans);font-size:.88rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.7rem .95rem;margin:.6rem 0 .4rem}.course .text ul{margin:.35rem 0 0;font-size:.9rem;font-family:var(--serif)}.course .text li{margin:0}
+.method{background:var(--surface);border:1px dashed var(--accent);border-radius:16px;padding:1.4rem 1.6rem;margin-top:1.4rem}.method h3{margin-bottom:.6rem}
+.course .text b{font-weight:500;color:var(--accent)}
+.module{border:2px solid var(--accent)}
+.btn.pick{font-size:.9rem;padding:.65rem 1.3rem}.picks{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}.course .state{font-family:var(--sans);font-size:.8rem;letter-spacing:.06em;margin:.9rem 0 0;padding:.45rem .8rem;border-radius:8px;text-align:left}.course .state.open{background:var(--accent);color:var(--bg);display:inline-block}.course .state.soon{border:1px dashed var(--accent);color:var(--accent)}.course .when{font-family:var(--sans);font-size:.88rem;color:var(--ink);background:var(--bg);border-left:3px solid var(--accent);padding:.55rem .8rem;margin:.6rem 0 0;border-radius:0 8px 8px 0}.course .note{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:.6rem 0 0;text-align:left}
+.twocol{display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start}.maincol{flex:999 1 480px;min-width:0}.guide{flex:1 1 260px;position:sticky;top:1.5rem;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.4rem}.guide h3{font-size:1.2rem;margin-bottom:.6rem}.guide p{font-size:.98rem;margin:0}
+@media (min-width:1100px){.wrap:has(.twocol){max-width:1120px}}
+.course .ex{font-size:1.03rem;background:var(--bg);border-radius:10px;padding:.8rem 1rem;margin:.8rem 0 1rem}.course .ex b{font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--accent);display:block;margin-bottom:.3rem}
+*{font-style:normal!important}p,li,.lead,blockquote,.card p,.three p{text-align:justify;hyphens:auto}
+.igbar{background:var(--surface);border-bottom:1px solid var(--line);padding:1.4rem 0}.igbar .wrap{display:flex;gap:1.4rem;align-items:flex-start;flex-wrap:wrap}.igbar a.handle{font-family:var(--sans);font-weight:500;font-size:1rem;color:var(--bg);background:var(--accent);padding:.5rem 1rem;border-radius:999px;text-decoration:none;white-space:nowrap}.igbar p{margin:0;flex:1 1 320px;font-size:1rem;color:var(--muted)}
+.welcome{text-align:center}.welcome .gate{display:inline-block;font-family:var(--serif);font-size:1.35rem;font-style:italic;color:var(--accent);border:1px solid var(--accent);border-radius:120px 120px 14px 14px;padding:2.4rem 3rem 1.3rem;margin:.6rem auto 1.8rem;max-width:560px;background:var(--surface)}.welcome .gate small{display:block;font-family:var(--sans);font-style:normal;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:.7rem}.letter{text-align:left;max-width:680px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.8rem 2rem;box-shadow:0 1px 0 var(--line)}.letter p{font-size:1.12rem}.letter .salute{font-style:italic;color:var(--muted)}.letter .sign{text-align:right;font-style:italic;color:var(--accent);margin:1.2rem 0 0}.closing{text-align:center;font-style:italic;font-size:1.2rem;margin-top:1.8rem}
+</style>
+</head>
+<body>
+<div class="igbar"><div class="wrap"><a class="handle" href="https://instagram.com/philopharmakon">@philopharmakon</a><p><b style="font-weight:500;color:var(--ink)">¿Por qué Philopharmakon?</b> El nombre une dos palabras griegas: <b style="font-weight:500;color:var(--ink)">philía</b>, amor, y <b style="font-weight:500;color:var(--ink)">phármakon</b>, remedio. Epicuro decía que es vana la palabra del filósofo que no cura ningún sufrimiento humano, y sus seguidores resumieron su enseñanza en un “cuádruple remedio” (tetraphármakon): no temer a los dioses, no temer a la muerte, saber que el bien es fácil de alcanzar y que el dolor es fácil de soportar. Philopharmakon es eso: amar la filosofía como un remedio para vivir.</p></div></div>
+<header class="hero"><div class="wrap">
+<p class="kicker">Ejercicios filosóficos para llevar una vida buena</p>
+<h1>¿Cómo apropiarse de la filosofía para vivir?</h1>
+<p class="lead">En esta comunidad filosófica no hay jerarquías, ni autoridad, ni evaluaciones, ni rigidez académica: solo la voluntad de entender otras opciones de existencia y de construir la propia vida. El conocimiento filosófico se vuelve un conjunto de herramientas que cada una y cada uno puede usar libremente para moldear su existencia.</p>
+<a class="btn" href="#reuniones">¿Cómo se realizan las reuniones?</a>
+<nav><a href="#comunidad">Bienvenida</a><a href="#reuniones">Reuniones</a><a href="#metodo">Método</a><a href="#c1">1 · Cómo leer</a><a href="#c2">Antigüedad</a><a href="#c9">Modernidad</a><a href="#c15">Siglos XX y XXI</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<section id="comunidad"><div class="wrap">
+<p class="kicker">Bienvenida</p>
+<h2>Bienvenida, bienvenido a la comunidad filosófica</h2>
+<p>Este es un espacio digital para leer, pensar y vivir la filosofía en libertad y en compañía. Nos inspira el manifiesto <em>La comunidad filosófica</em>, de Michel Onfray: una fuente de inspiración, no una autoridad a la que haya que obedecer. Estos son sus rasgos.</p>
+<div class="grid">
+<div class="card"><span class="tag">Libertad</span><h3>Un espacio digital nómada</h3><p>Sin sede, sin dueño, sin gurú. Entras, participas y sales con libertad.</p></div>
+<div class="card"><span class="tag">Amistad</span><h3>La amistad como fundamento</h3><p>Aprendemos entre iguales, sin rivalidad.</p></div>
+<div class="card"><span class="tag">Compromiso</span><h3>Un contrato libre</h3><p>Te comprometes contigo mismo; nadie te obliga.</p></div>
+<div class="card"><span class="tag">Para todos</span><h3>Todos nacemos filósofos</h3><p>No hace falta formación previa para preguntar.</p></div>
+<div class="card"><span class="tag">Elitismo para todos</span><h3>Lo mejor, para cualquiera</h3><p>Grandes textos en un lenguaje claro.</p></div>
+<div class="card"><span class="tag">Autonomía</span><h3>Un maestro que enseña a liberarse de él</h3><p>Nadie te dice qué pensar: tú decides.</p></div>
+<div class="card"><span class="tag">Pensar juntos</span><h3>Un intelectual colectivo</h3><p>Las diferencias enriquecen; nadie tiene la última palabra.</p></div>
+<div class="card"><span class="tag">Del texto a la vida</span><h3>Una teoría con efectos prácticos</h3><p>La filosofía vale por lo que cambia en tu vida.</p></div>
+<div class="card"><span class="tag">Microrresistencias</span><h3>Pequeñas revoluciones</h3><p>La libertad empieza por transformar la propia vida.</p></div>
+</div>
+<p class="closing"><b style="font-weight:500">La meta:</b> que la filosofía sirva como herramienta para la vida.</p>
+</div></section>
+
+<section id="reuniones"><div class="wrap"><div class="twocol"><div class="maincol">
+<h2>¿Cómo se realizan las reuniones?</h2>
+<p>Por ahora, todas las reuniones son <b style="font-weight:500">digitales y sin costo</b>. Si alguien quiere cooperar económicamente con el proyecto, su aporte se recibe con gratitud, pero es completamente voluntario.</p>
+<h3 style="margin-top:2rem">Leer como Pierre Hadot</h3>
+<p>Seguimos el modo de leer filosofía que propuso el historiador Pierre Hadot. Para él, la filosofía antigua no era un sistema de teorías para memorizar, sino una forma de vida, y sus textos se escribían para transformar a quien los leía. Por eso leemos despacio, volvemos sobre las frases, nos preguntamos qué manera de vivir propone cada autor y la ponemos a prueba en la vida diaria.</p>
+<h3 style="margin-top:2rem">Textos que invitan a cambiar de vida</h3>
+<p>Leeremos los textos como si fueran <em>protrépticos</em>: en griego, discursos que “empujan hacia adelante”, escritos para exhortar a alguien a abrazar la vida filosófica. No los leemos para acumular información, sino para dejarnos interpelar por ellos: ¿qué me pide este texto?, ¿qué cambiaría en mi vida si lo tomara en serio?</p>
+<h3 style="margin-top:2rem">Los ejercicios espirituales</h3>
+<p>En las sesiones iremos descubriendo lo que Hadot llamó <em>ejercicios espirituales</em>: prácticas que los filósofos antiguos usaban para transformar su manera de ver el mundo. Nada tienen que ver con la religión, y aquí apenas los mencionamos: forman parte de lo que exploraremos juntos.</p>
+</div>
+<aside class="guide"><span class="tag">Quién acompaña</span>
+<h3>Luis</h3>
+<p>Filósofo por la UNAM y maestro en Filosofía de la Ciencia. En su tesis “El cuidado sociopolítico de los afectos en Spinoza”, leyó la Ética como una terapia de los afectos y sostuvo que la felicidad no es un asunto privado, sino algo que se cuida con otros. En “Tristeza y poder: cuadros de la vida cotidiana” pensó, con Spinoza, Foucault, Camus y Onfray, las situaciones diarias que nos entristecen, buscando una filosofía clara que ayude a conducir la vida hacia la alegría. En su tesis de maestría, “Sobre dispositivos y tiempo vivido”, se preguntó cómo la tecnología moldea nuestra experiencia del tiempo y por qué pensar exige lentitud. De esas tres búsquedas nace Philopharmakon: la filosofía como herramienta para vivir.</p>
+</aside>
+</div></div></section>
+
+
+
+
+<section id="cursos"><div class="wrap">
+<h2>El recorrido</h2>
+<p class="muted">Primero se aprende a leer; después, quince ideas de la buena vida. Cada sesión parte de un texto y de una pregunta: ¿qué es, para este autor, llevar una buena vida? Se lee, se discute con espíritu crítico y se prueba en la vida diaria.</p>
+
+<div class="method" id="metodo"><span class="tag">En todas las sesiones</span>
+<h3>El método de cada sesión</h3>
+<p style="font-size:1.03rem;margin-bottom:1rem">En cada sesión intentamos traer al presente la visión del autor para reflexionar sobre su pertinencia y su aplicabilidad hoy: ¿qué sigue vivo de esta idea?, ¿qué ya no nos sirve?, ¿cómo se viviría en nuestro tiempo?</p>
+</div>
+
+<p class="period">Punto de partida</p>
+<article class="course module" id="c1"><span class="tag">1 · Pierre Hadot</span>
+<h3>Cómo leer filosofía para vivir</h3>
+<p>Para el historiador Pierre Hadot, la filosofía antigua fue sobre todo una forma de vida, y leer era un ejercicio espiritual: no se leía para informarse, sino para formarse y transformarse. Leer así significa detenerse, leer despacio, volver sobre uno mismo y preguntarse qué manera de vivir propone el texto y cuál quiero elegir. Esta primera sesión prepara la lectura de todos los autores que siguen.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Pierre Hadot, <em>La filosofía como forma de vida</em> (fragmentos)</li><li>Pierre Hadot, <em>Ejercicios espirituales y filosofía antigua</em> (fragmentos)</li></ul></div>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state open">Sesión obligatoria: con ella comienza cada curso, sea cual sea el autor que elijas.</p></article>
+
+<p class="period">Antigüedad</p>
+
+<article class="course" id="c2"><span class="tag">2 · Sócrates</span>
+<h3>Una vida examinada</h3>
+<p class="ask">¿Qué es una buena vida según Sócrates?</p>
+<p>Para Sócrates, una vida sin examen no merece ser vivida. Vivir bien es cuidar el alma: buscar la verdad con otros, obrar con justicia y preferir sufrir una injusticia antes que cometerla. La felicidad depende de la virtud, que es un saber, y no de la riqueza ni de la fama.</p>
+<div class="text"><b>Textos para leer</b><ul><li><em>Apología de Sócrates</em>, de Platón</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando tengas que tomar una decisión difícil y no sepas qué hacer, pide a alguien de confianza que solo te haga preguntas, sin darte consejos, y respóndelas por escrito: descubrirás todo lo que dabas por sentado.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state open">Inscripciones abiertas</p><p class="when">Las reuniones pueden ser martes, miércoles o jueves y empiezan en enero. Si prefieres empezar en alguna semana de diciembre, escríbelo en tu correo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20inscribirme%3A%20S%C3%B3crates&amp;body=Hola%2C%20quiero%20tomar%20la%20sesi%C3%B3n%20sobre%20S%C3%B3crates.%0A%0ANombre%3A%0AEdad%3A%0AD%C3%ADa%20que%20prefiero%20%28martes%2C%20mi%C3%A9rcoles%20o%20jueves%29%3A%0AHorario%20en%20el%20que%20puedo%20reunirme%3A%0A%C2%BFMe%20gustar%C3%ADa%20empezar%20en%20alguna%20semana%20de%20diciembre%3F%20%28cu%C3%A1l%29%3A%0A%0A%C2%A1Gracias%21">Elegir esta sesión por correo</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c3"><span class="tag">3 · Aristóteles</span>
+<h3>La felicidad como actividad plena</h3>
+<p class="ask">¿Qué es una buena vida según Aristóteles?</p>
+<p>Para Aristóteles, la felicidad es el fin que todos buscan: una actividad del alma conforme a la virtud a lo largo de una vida completa. Requiere carácter formado por hábitos, prudencia y amigos; la vida más plena es la que contempla y comprende.</p>
+<div class="text"><b>Textos para leer</b><ul><li><em>Ética a Nicómaco</em>, libros I y X (selección)</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando un mal hábito te domine (gritar, postergar, gastar de más), elige su contrario en una versión pequeña y repítelo cada día durante dos semanas: el carácter se forma por repetición.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Arist%C3%B3teles&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Arist%C3%B3teles.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c4"><span class="tag">4 · Estoicos: Epicteto, Séneca y Marco Aurelio</span>
+<h3>La serenidad de quien distingue lo que depende de él</h3>
+<p class="ask">¿Qué es una buena vida según los estoicos?</p>
+<p>Para los estoicos, vivir bien es vivir conforme a la naturaleza y a la razón. La virtud basta para ser feliz; salud, dinero o fama son “indiferentes”. La vida lograda es la del sabio: libre porque solo desea lo que depende de él, sereno ante lo que no controla y justo con los demás.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Epicteto, <em>Enquiridión</em> (selección)</li><li>Séneca, <em>Sobre la brevedad de la vida</em></li><li>Marco Aurelio, <em>Meditaciones</em>, libro II</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando algo te altere (un jefe, un diagnóstico, una crítica), divide una hoja en dos columnas, “depende de mí” y “no depende de mí”, y pon tu energía solo en la primera.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state open">Inscripciones abiertas</p><p class="when">Las reuniones pueden ser martes, miércoles o jueves y empiezan en enero. Si prefieres empezar en alguna semana de diciembre, escríbelo en tu correo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20inscribirme%3A%20Estoicos&amp;body=Hola%2C%20quiero%20tomar%20la%20sesi%C3%B3n%20sobre%20Estoicos.%0A%0ANombre%3A%0AEdad%3A%0AD%C3%ADa%20que%20prefiero%20%28martes%2C%20mi%C3%A9rcoles%20o%20jueves%29%3A%0AHorario%20en%20el%20que%20puedo%20reunirme%3A%0A%C2%BFMe%20gustar%C3%ADa%20empezar%20en%20alguna%20semana%20de%20diciembre%3F%20%28cu%C3%A1l%29%3A%0A%0A%C2%A1Gracias%21">Elegir esta sesión por correo</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c5"><span class="tag">5 · Epicuro</span>
+<h3>El placer sereno entre amigos</h3>
+<p class="ask">¿Qué es una buena vida según Epicuro?</p>
+<p>Para Epicuro, la vida feliz es un cuerpo sin dolor y un alma sin turbación. Se alcanza limitando los deseos, liberándose del miedo a los dioses y a la muerte, y viviendo con sencillez entre amigos: quien vive así, dice, vive “como un dios entre los hombres”.</p>
+<div class="text"><b>Textos para leer</b><ul><li><em>Carta a Meneceo</em></li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando la ansiedad te empuje a comprar o consumir algo, detente y pregúntate si es un deseo natural y necesario, solo natural o ninguno de los dos; si no es necesario, espera un día antes de decidir.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Epicuro&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Epicuro.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c6"><span class="tag">6 · Antifón de Atenas</span>
+<h3>Vivir sin tristeza, en paz consigo mismo</h3>
+<p class="ask">¿Qué es una buena vida según Antifón de Atenas?</p>
+<p>Para Antifón, según Onfray, vivir bien es vivir sin tristeza y en concordia consigo mismo: seguir la naturaleza antes que las convenciones, desconfiar de los falsos bienes que se vuelven cadenas y aliviar el sufrimiento con la palabra.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Fragmentos y testimonios, con el capítulo de Onfray en <em>Las sabidurías de la Antigüedad</em></li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando la tristeza te pese, busca a alguien que te escuche a solas y cuéntale en voz alta lo que te pasa: poner el malestar en palabras es el primer paso para aliviarlo.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Antif%C3%B3n%20de%20Atenas&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Antif%C3%B3n%20de%20Atenas.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c7"><span class="tag">7 · Aristipo de Cirene</span>
+<h3>El placer lúcido del instante</h3>
+<p class="ask">¿Qué es una buena vida según Aristipo de Cirene?</p>
+<p>Para Aristipo, la buena vida está hecha de placeres presentes gozados con inteligencia. El sabio aprovecha el instante propicio, se adapta a toda circunstancia y conserva su libertad: disfruta de todo sin depender de nada.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Anécdotas de Diógenes Laercio, <em>Vidas</em>, libro II</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando sientas que algo te tiene atrapado (el celular, el dinero, una costumbre), pasa un día entero sin ello y observa qué ocurre: gozar sin ser poseído es saber entrar y salir del placer.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Aristipo%20de%20Cirene&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Aristipo%20de%20Cirene.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c8"><span class="tag">8 · Diógenes y los cínicos</span>
+<h3>La libertad de quien necesita poco</h3>
+<p class="ask">¿Qué es una buena vida según Diógenes?</p>
+<p>Para Diógenes, vivir bien es vivir libre: según la naturaleza, con lo mínimo, sin necesitar la aprobación de nadie. Quien no desea casi nada no puede ser esclavizado por nada, ni siquiera por un rey.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Anécdotas de Diógenes Laercio, <em>Vidas</em>, libro VI</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando el miedo al qué dirán te paralice, haz algo pequeño e inofensivo que normalmente evitarías por vergüenza, y comprueba que el mundo sigue en pie.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Di%C3%B3genes%20y%20los%20c%C3%ADnicos&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Di%C3%B3genes%20y%20los%20c%C3%ADnicos.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<p class="period">Modernidad</p>
+
+<article class="course" id="c9"><span class="tag">9 · Montaigne</span>
+<h3>Gozar lealmente de la propia existencia</h3>
+<p class="ask">¿Qué es una buena vida según Montaigne?</p>
+<p>Para Montaigne, vivir bien es aceptar la condición humana con sus límites, conocerse sin engaño y vivir con moderación y buen humor: la obra maestra del ser humano es vivir como conviene.</p>
+<div class="text"><b>Textos para leer</b><ul><li>“De la experiencia” (<em>Ensayos</em> III, 13)</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando estés confundido sobre lo que sientes o quieres, escribe una página sobre ti sin corregirla ni juzgarte; al releerla al día siguiente verás con más claridad quién eres hoy.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Montaigne&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Montaigne.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c10"><span class="tag">10 · Spinoza</span>
+<h3>La alegría de comprender</h3>
+<p class="ask">¿Qué es una buena vida según Spinoza?</p>
+<p>Para Spinoza, vivir bien es pasar de la servidumbre de las pasiones tristes a la libertad que da el conocimiento. La vida lograda es la de quien comprende las causas de lo que le sucede y aumenta su potencia de actuar; su fin es la beatitud, una alegría serena y constante.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Inicio del <em>Tratado de la reforma del entendimiento</em></li><li><em>Ética</em> IV, fragmentos (escolio de la proposición 45)</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando te invadan la culpa, la rabia o la envidia, escribe qué pasó y cuáles fueron sus causas, sin juzgarte: comprender por qué ocurrió te libera de sufrir dos veces.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Spinoza&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Spinoza.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c11"><span class="tag">11 · La Mettrie</span>
+<h3>La felicidad del cuerpo, aquí y ahora</h3>
+<p class="ask">¿Qué es una buena vida según La Mettrie?</p>
+<p>Para La Mettrie, la felicidad es temporal y corporal: se juega aquí y ahora, en un cuerpo bien organizado. Vivir bien es gozar sin culpa ni remordimientos inútiles, con un “temperamento feliz”, sin temor a la muerte y con ternura hacia los demás.</p>
+<div class="text"><b>Textos para leer</b><ul><li><em>Discurso sobre la felicidad</em> (selección)</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando estés a punto de discutir o de tomar una decisión importante, revisa primero tu cuerpo: si tienes hambre, sueño o cansancio, posterga la decisión, porque el ánimo depende del cuerpo.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20La%20Mettrie&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20La%20Mettrie.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c12"><span class="tag">12 · Thoreau</span>
+<h3>Vivir deliberadamente</h3>
+<p class="ask">¿Qué es una buena vida según Thoreau?</p>
+<p>Para Thoreau, vivir bien es enfrentar solo los hechos esenciales de la vida para no descubrir, al morir, que no se ha vivido. La vida lograda es sencilla, libre, en contacto con lo salvaje y fiel a la propia conciencia; la riqueza se mide por las cosas de las que uno puede prescindir.</p>
+<div class="text"><b>Textos para leer</b><ul><li><em>Walden</em>, capítulo 2: “Dónde viví y para qué”</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando te sientas abrumado, sal a caminar al menos una hora sin teléfono ni destino; al volver, anota una cosa de tu vida que podrías simplificar desde hoy.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Thoreau&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Thoreau.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c13"><span class="tag">13 · Nietzsche</span>
+<h3>El sí a la vida</h3>
+<p class="ask">¿Qué es una buena vida según Nietzsche?</p>
+<p>Para Nietzsche, la vida buena es la que uno podría querer repetir eternamente: decir sí a todo lo vivido, incluido el dolor, y crear los propios valores para llegar a ser lo que se es.</p>
+<div class="text"><b>Textos para leer</b><ul><li><em>La gaya ciencia</em> §341 y fragmentos</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando atravieses una etapa difícil, pregúntate si estarías dispuesto a vivirla otra vez, exactamente igual: la respuesta te dirá qué aceptar y qué necesitas cambiar.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Nietzsche&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Nietzsche.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c14"><span class="tag">14 · Plinio el Joven</span>
+<h3>Tiempo para existir, no solo para trabajar</h3>
+<p class="ask">¿Qué es una buena vida según Plinio el Joven?</p>
+<p>Para Plinio, leído por Onfray, la vida buena reserva tiempo para existir: un cuerpo cuidado, sentidos despiertos, comida sencilla, lectura, escritura y amigos, en un lugar elegido. Vivir bien es hacer del propio tiempo una obra de sí.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Carta a Galo sobre su villa de Laurento (<em>Cartas</em> II, 17)</li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando sientas que el trabajo te consume, reserva cada día una franja sin pantallas ni obligaciones para leer, pasear o conversar: ese tiempo libre es tiempo para construirte.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Plinio%20el%20Joven&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Plinio%20el%20Joven.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<p class="period">Siglos XX y XXI</p>
+
+<article class="course" id="c15"><span class="tag">15 · Albert Camus</span>
+<h3>Ser feliz sin Dios ni sentido último</h3>
+<p class="ask">¿Qué es una buena vida según Albert Camus?</p>
+<p>Para Camus, la vida vale la pena aun sin Dios ni sentido último. Vivir bien es vivir con lucidez ante el absurdo, sentir intensamente el mundo y la belleza, amar, y rebelarse contra la injusticia con medida: hay que imaginarse a Sísifo feliz.</p>
+<div class="text"><b>Textos para leer</b><ul><li>“Bodas en Tipasa” (<em>Bodas</em>)</li><li>Capítulo final de <em>El mito de Sísifo</em></li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando la vida te parezca absurda o sin sentido, sal a un lugar concreto y descríbelo con los cinco sentidos; luego elige un gesto cotidiano y hazlo tuyo, como Sísifo con su roca.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state open">Inscripciones abiertas</p><p class="when">Las reuniones pueden ser martes, miércoles o jueves y empiezan en enero. Si prefieres empezar en alguna semana de diciembre, escríbelo en tu correo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20inscribirme%3A%20Albert%20Camus&amp;body=Hola%2C%20quiero%20tomar%20la%20sesi%C3%B3n%20sobre%20Albert%20Camus.%0A%0ANombre%3A%0AEdad%3A%0AD%C3%ADa%20que%20prefiero%20%28martes%2C%20mi%C3%A9rcoles%20o%20jueves%29%3A%0AHorario%20en%20el%20que%20puedo%20reunirme%3A%0A%C2%BFMe%20gustar%C3%ADa%20empezar%20en%20alguna%20semana%20de%20diciembre%3F%20%28cu%C3%A1l%29%3A%0A%0A%C2%A1Gracias%21">Elegir esta sesión por correo</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+
+<article class="course" id="c16"><span class="tag">16 · Michel Onfray</span>
+<h3>Gozar y hacer gozar</h3>
+<p class="ask">¿Qué es una buena vida según Michel Onfray?</p>
+<p>Para Onfray, la buena vida es hedonista, materialista y libertaria: gozar y hacer gozar sin dañar a nadie, con un cuerpo reconciliado, un pensamiento libre de dogmas y una vida coherente con lo que se piensa.</p>
+<div class="text"><b>Textos para leer</b><ul><li>Un capítulo de <em>Sabiduría. Saber vivir al pie de un volcán</em></li></ul></div>
+<p class="ex"><b>Ejercicio práctico</b> Cuando una idea o un maestro te parezcan incuestionables, sepáralos en dos columnas: lo que sigue vivo para ti y lo que ya no te sirve. Pensar con libertad es examinar incluso lo que admiras.</p>
+<div class="meta">Duración: [por definir] · Modalidad: en línea · Sin costo</div>
+<p class="state soon">Se abrirá próximamente. Si al menos tres personas la solicitan, abrimos un grupo.</p><div class="picks"><a class="btn pick" href="mailto:philopharmakon@gmail.com?subject=Quiero%20que%20se%20abra%20la%20sesi%C3%B3n%3A%20Michel%20Onfray&amp;body=Hola%2C%20quiero%20que%20se%20abra%20la%20sesi%C3%B3n%20sobre%20Michel%20Onfray.%0A%0ANombre%3A%0AEdad%3A%0AHorarios%20en%20los%20que%20puedo%20reunirme%3A%0A%0A%C2%A1Gracias%21">Quiero que se abra esta sesión</a><a class="btn ghost pick" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje por Instagram</a></div><p class="note">En tu mensaje indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p></article>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+<h2>Empecemos a practicar</h2>
+<p class="muted">Escríbeme para conocer las fechas, resolver dudas o armar un grupo.</p>
+<div class="btns"><a class="btn" href="mailto:philopharmakon@gmail.com">Escribir a philopharmakon@gmail.com</a><a class="btn ghost" href="https://ig.me/m/philopharmakon" target="_blank" rel="noopener">Enviar mensaje a @philopharmakon</a></div>
+<p class="muted" style="text-align:center">Indica tu nombre, tu edad y los horarios en los que puedes reunirte.</p>
+</div></section>
+
+<footer><div class="wrap">Philopharmakon · Ejercicios filosóficos para llevar una vida buena · Un texto, una idea de buena vida y una práctica por semana</div></footer>
+</body>
+</html>
